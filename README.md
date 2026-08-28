@@ -18,7 +18,7 @@ Tenho interesse em aprender, criar projetos e evoluir cada vez mais na área de 
 
 ## 🔗 Contatos
 
-* 💼 LinkedIn: [Meu LinkedIn][(https://www.linkedin.com/in/aline-dias-adm/))
+* 💼 LinkedIn: [(https://www.linkedin.com/in/aline-dias-adm/))
 * 📧 Gmail: aline.p.b.dias@gmail.com
 
 ---
